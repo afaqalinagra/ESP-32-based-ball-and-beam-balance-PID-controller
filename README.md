@@ -1,0 +1,2 @@
+# ESP-32-based-ball-and-beam-balance-PID-controller
+This repository contains the Arduino code for a Ball and Beam Balance system. It uses a Sharp IR sensor to measure the position of a ball on a beam and a servo motor to dynamically adjust the beam angle to maintain the ball at a target setpoint. It is implemented using a PID controller with smoothing via a running average filter for sensor readings
